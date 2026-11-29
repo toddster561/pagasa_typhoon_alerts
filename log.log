@@ -1,24 +1,24 @@
-2026-11-28 04:26:36,406 - DEBUG - Checking Website Response
-2026-11-28 04:26:36,407 - DEBUG - Starting new HTTPS connection (1): www.pagasa.dost.gov.ph:443
-2026-11-28 04:26:38,733 - DEBUG - https://www.pagasa.dost.gov.ph:443 "GET /tropical-cyclone-advisory-iframe HTTP/1.1" 200 None
-2026-11-28 04:26:39,205 - DEBUG - Starting new HTTPS connection (1): www.pagasa.dost.gov.ph:443
-2026-11-28 04:26:40,483 - DEBUG - https://www.pagasa.dost.gov.ph:443 "GET /tropical-cyclone/severe-weather-bulletin HTTP/1.1" 200 None
-2026-11-28 04:26:40,930 - DEBUG - Starting new HTTPS connection (1): www.pagasa.dost.gov.ph:443
-2026-11-28 04:26:42,105 - DEBUG - https://www.pagasa.dost.gov.ph:443 "GET /tropical-cyclone/tc-threat-potential-forecast HTTP/1.1" 200 None
-2026-11-28 04:26:42,553 - DEBUG - ~~~~~~~~~~~~~~~~~~
-2026-11-28 04:26:42,553 - DEBUG - Checking Advisory
-2026-11-28 04:26:42,581 - INFO - No Advisory Found
-2026-11-28 04:26:42,581 - DEBUG - ~~~~~~~~~~~~~~~~~~
-2026-11-28 04:26:42,581 - DEBUG - Checking Bulletin
-2026-11-28 04:26:42,608 - INFO - No Bulletin Found
-2026-11-28 04:26:42,608 - DEBUG - ~~~~~~~~~~~~~~~~~~
-2026-11-28 04:26:42,608 - DEBUG - Checking Threat Potential
-2026-11-28 04:26:42,638 - DEBUG - Starting new HTTPS connection (1): pubfiles.pagasa.dost.gov.ph:443
-2026-11-28 04:26:44,829 - DEBUG - https://pubfiles.pagasa.dost.gov.ph:443 "GET /pagasaweb/files/climate/tcthreat/TC_Threat_and_S2S_Forecast.pdf HTTP/1.1" 200 2610910
-2026-11-28 04:26:47,920 - INFO - Forecast Date: From November 26, 2026 to December 09, 2026
-2026-11-28 04:26:47,920 - INFO - Likelihood: LESS over the next two weeks
-2026-11-28 04:26:47,920 - DEBUG - ~~~~~~~~~~~~~~~~~~
-2026-11-28 04:26:47,921 - DEBUG - {
+2026-11-29 03:24:44,849 - DEBUG - Checking Website Response
+2026-11-29 03:24:44,851 - DEBUG - Starting new HTTPS connection (1): www.pagasa.dost.gov.ph:443
+2026-11-29 03:24:47,000 - DEBUG - https://www.pagasa.dost.gov.ph:443 "GET /tropical-cyclone-advisory-iframe HTTP/1.1" 200 None
+2026-11-29 03:24:47,398 - DEBUG - Starting new HTTPS connection (1): www.pagasa.dost.gov.ph:443
+2026-11-29 03:24:48,415 - DEBUG - https://www.pagasa.dost.gov.ph:443 "GET /tropical-cyclone/severe-weather-bulletin HTTP/1.1" 200 None
+2026-11-29 03:24:48,812 - DEBUG - Starting new HTTPS connection (1): www.pagasa.dost.gov.ph:443
+2026-11-29 03:24:49,910 - DEBUG - https://www.pagasa.dost.gov.ph:443 "GET /tropical-cyclone/tc-threat-potential-forecast HTTP/1.1" 200 None
+2026-11-29 03:24:50,303 - DEBUG - ~~~~~~~~~~~~~~~~~~
+2026-11-29 03:24:50,303 - DEBUG - Checking Advisory
+2026-11-29 03:24:50,317 - INFO - No Advisory Found
+2026-11-29 03:24:50,317 - DEBUG - ~~~~~~~~~~~~~~~~~~
+2026-11-29 03:24:50,318 - DEBUG - Checking Bulletin
+2026-11-29 03:24:50,334 - INFO - No Bulletin Found
+2026-11-29 03:24:50,334 - DEBUG - ~~~~~~~~~~~~~~~~~~
+2026-11-29 03:24:50,334 - DEBUG - Checking Threat Potential
+2026-11-29 03:24:50,349 - DEBUG - Starting new HTTPS connection (1): pubfiles.pagasa.dost.gov.ph:443
+2026-11-29 03:24:52,319 - DEBUG - https://pubfiles.pagasa.dost.gov.ph:443 "GET /pagasaweb/files/climate/tcthreat/TC_Threat_and_S2S_Forecast.pdf HTTP/1.1" 200 2610910
+2026-11-29 03:24:55,271 - INFO - Forecast Date: From November 26, 2026 to December 09, 2026
+2026-11-29 03:24:55,271 - INFO - Likelihood: LESS over the next two weeks
+2026-11-29 03:24:55,271 - DEBUG - ~~~~~~~~~~~~~~~~~~
+2026-11-29 03:24:55,271 - DEBUG - {
     "Bulletin": {
         "Rosal": "Bulletin 16"
     },
@@ -30,4 +30,4 @@
         "likelihood": "LESS"
     }
 }
-2026-11-28 04:26:47,921 - DEBUG - Entire Process Executed
+2026-11-29 03:24:55,272 - DEBUG - Entire Process Executed
